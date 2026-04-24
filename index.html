@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #333; background: #f5f5f5; line-height: 1.6; }
+    a { color: #007bff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header { background: #2c3e50; color: #fff; padding: 2rem 1rem; text-align: center; }
+    header h1 { font-size: 2rem; margin-bottom: 0.3rem; }
+    header p { opacity: 0.8; font-size: 1rem; }
+    nav { margin-top: 1rem; }
+    nav a { color: #ecf0f1; margin: 0 0.8rem; font-size: 0.95rem; }
+
+    main { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+
+    .post { background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .post h2 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+    .post .meta { font-size: 0.85rem; color: #999; margin-bottom: 0.8rem; }
+    .post p { font-size: 0.95rem; }
+    .post .read-more { margin-top: 0.8rem; display: inline-block; font-size: 0.9rem; }
+
+    .about { background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .about h2 { font-size: 1.3rem; margin-bottom: 0.8rem; }
+    .about p { font-size: 0.95rem; }
+
+    footer { text-align: center; padding: 2rem 1rem; color: #999; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+    <p>记录生活，分享思考</p>
+    <nav>
+      <a href="#posts">文章</a>
+      <a href="#about">关于</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="posts">
+      <article class="post">
+        <h2>你好，世界</h2>
+        <div class="meta">2026-04-24</div>
+        <p>这是我的第一篇博客文章。在这里，我会分享关于编程、技术和生活的点滴。希望你能在这里找到有用的内容。</p>
+        <a class="read-more" href="#">阅读全文 &rarr;</a>
+      </article>
+
+      <article class="post">
+        <h2>用 HTML 写一个个人博客</h2>
+        <div class="meta">2026-04-23</div>
+        <p>用纯 HTML 和 CSS 就能搭建一个简洁美观的个人博客页面，无需任何框架。本文介绍了一种轻量级的实现方式。</p>
+        <a class="read-more" href="#">阅读全文 &rarr;</a>
+      </article>
+
+      <article class="post">
+        <h2>Git 常用命令速查</h2>
+        <div class="meta">2026-04-22</div>
+        <p>日常开发中常用的 Git 命令整理，包括初始化仓库、提交代码、分支管理等操作，适合快速查阅。</p>
+        <a class="read-more" href="#">阅读全文 &rarr;</a>
+      </article>
+    </section>
+
+    <section id="about" class="about">
+      <h2>关于我</h2>
+      <p>一个热爱编程的开发者，喜欢探索新技术，乐于分享所学。这个博客是我记录成长的地方。</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 My Blog &middot; Built with ❤️
+  </footer>
+</body>
+</html>
